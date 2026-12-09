@@ -16,7 +16,7 @@ class MyApp extends StatelessWidget {
       title: "My title",
       home: Scaffold(
         appBar: AppBar(
-          title: Text("My Application"),
+          title: Text("Test DevOps"),
           backgroundColor: Colors.blue,
           centerTitle: true,
         ),
